@@ -1,4 +1,4 @@
-# Timetable File (<code>timetable.txt</code>)
+# Timetable File (timetable.txt)
 This is a normal text file, but the lines all have different meanings and need to formatted appropriately. The timetable is assumed to start on a Monday and is over 5 days in a week. If more than 5 days are given in the file, the timetable will be split into 5 day weeks and circulated in the order given.
 ```|``` are used as item separators, and ```;``` are used as separators within items. This is only used in reference to times and teachers.
 An example file can be seen below.
